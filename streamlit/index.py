@@ -12,7 +12,24 @@ st.subheader("テキスト")
 # * `st.write("テキスト")`: **万能な表示**（Markdown記法やPythonの変数なども自動で解釈します）
 st.write("テキスト")
 # * `st.markdown("Markdownテキスト")`: **Markdown専用**の表示
-st.markdown("Markdownテキスト")
+st.markdown(
+    """ 
+    ---ここからマークダウン---
+    # Headline 1
+    ## Headline 2
+    ### Headline 3
+    
+    - list 1
+    - list 2
+    - list 3
+
+    **There's :rainbow[so much] you can build!**
+    
+    We prepared a few examples for you to get started. Just 
+    click on the buttons above and discover what you can do 
+    with Streamlit. 
+    """
+)
 # * `st.code("コード", language="python")`: **プログラムコード**を色付きで表示
 st.code("コード", language="python")
 # * `st.text("テキスト")`: **整形済みテキスト**（改行やスペースをそのまま表示）
